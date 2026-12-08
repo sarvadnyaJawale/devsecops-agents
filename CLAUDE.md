@@ -23,6 +23,15 @@ python -I tests/test_sca_hunter_client.py
 python -I tests/test_report_writer.py
 ```
 
+## Brain
+
+The `brain/` directory is an Obsidian vault — persistent memory across sessions.
+
+- **Read first.** Read brain files relevant to your task before acting.
+- **Write** after mistakes, corrections, or notable codebase learnings.
+- **Structure:** One topic per file. Directories with `[[wikilink]]` indexes — no inlined content.
+- **Maintain:** Delete outdated notes and stale artifacts.
+
 ## Security Rules
 
 - Never expose internal Air Arabia infrastructure details, IPs, or credentials
